@@ -45,9 +45,14 @@ function getActivityPlaces(region, datasets = REGION_DATASETS) {
   return {
     success: true,
     region,
-    places: places
-      .filter((place) => (place.activities || []).length > 1)
-      .map((place) => ({ id: place.id, name: place.name, activities: availableActivitiesForPlace(place) })),
+    places: places.map((place) => ({
+      id: place.id, name: place.name, category: place.category || "unknown",
+      durationMinutes: Number.isFinite(place.durationMinutes) ? place.durationMinutes : null,
+      cost: { costTRY: place.costTRY, costMinTRY: place.costMinTRY, costMaxTRY: place.costMaxTRY, costConfidence: place.costConfidence || "unknown" },
+      openingHoursStatus: place.openingHoursStatus || "unknown",
+      geocodeStatus: place.geocodeStatus || "unknown",
+      activities: availableActivitiesForPlace(place),
+    })),
   };
 }
 

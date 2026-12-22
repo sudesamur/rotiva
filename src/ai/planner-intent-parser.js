@@ -45,7 +45,7 @@ function parseInterests(text) {
 
 function parseWalkingPreference(text) {
   const normalized = fold(text);
-  if (normalized.includes("cok yurumek istemiyorum") || normalized.includes("az yurumek istiyorum")) return "low";
+  if (normalized.includes("az yuruyus") || normalized.includes("cok yurumek istemiyorum") || normalized.includes("az yurumek istiyorum")) return "low";
   if (normalized.includes("yurumeyi seviyorum")) return "high";
   return null;
 }

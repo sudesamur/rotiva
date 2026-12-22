@@ -1,0 +1,13 @@
+0 tests/activity-candidate-adapter.test.js
+0 tests/api.integration.test.js
+0 tests/frontend-client.test.js
+0 tests/llm-provider.test.js
+0 tests/normalize-place.test.js
+0 tests/place-suitability-score.test.js
+0 tests/planner-intent.test.js
+0 tests/planner-service.test.js
+0 tests/region-scenario-evaluator.test.js
+0 tests/route-optimizer.test.js
+0 tests/scenario-evaluator.test.js
+0 tests/sprint1-acceptance.test.js
+0 tests/sprint2.test.js

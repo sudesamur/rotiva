@@ -19,7 +19,7 @@
           <label>Bölge<select id="region" name="region" required></select></label>
           <div class="field-grid">
             <label>Süre (dakika)<input id="availableMinutes" name="availableMinutes" type="number" min="1" value="360" required /></label>
-            <label>Bütçe (TL)<input id="budgetTRY" name="budgetTRY" type="number" min="0" placeholder="Belirsiz" /></label>
+            <label>Bütçe (TL)<input id="budgetTRY" name="budgetTRY" type="number" min="0" placeholder="Boşsa bütçe belirtilmez" step="any" /></label>
           </div>
           </section>
           <section class="form-group"><h3>İlgi alanların</h3><p class="field-hint">Birden fazla seçim yapabilirsin.</p>
@@ -38,9 +38,11 @@
             <label>Boylam<input id="startLng" type="number" step="any" value="28.9769" required /></label>
           </div>
           </section>
-          <section id="activity-selector" class="activity-selector" hidden><div class="activity-heading"><div><h3>İsteğe bağlı aktiviteler</h3><p class="field-hint">Belirli bir ziyaret türü seçmek istersen ekleyebilirsin.</p></div><span class="optional-tag">Opsiyonel</span></div><div id="activity-options"></div></section>
+          <section id="activity-selector" class="activity-selector" hidden><div class="activity-heading"><div><h3>Bölgedeki mekânlar ve aktiviteler</h3><p class="field-hint">Ayrıntıları görmek için mekân adına tıklayın. Birden fazla aktivitesi olan mekânlarda ziyaret türü seçebilirsiniz.</p></div></div><div id="activity-options"></div></section>
+          <div class="interpret-feedback" id="review" aria-live="polite"></div>
+          <button type="button" id="retry" hidden class="secondary-button">Tekrar dene</button>
           <p id="form-error" class="form-error" role="alert" hidden></p>
-          <button id="plan-button" type="submit" class="primary-button"><span>Plan oluştur</span><span aria-hidden="true">→</span></button>
+          <button id="plan-button" type="submit" class="primary-button"><span>Onayla ve plan oluştur</span><span aria-hidden="true">→</span></button>
         </form>
         <section id="result" class="card result-panel" aria-live="polite"><div class="empty-state"><span class="empty-icon" aria-hidden="true">⌁</span><h2>Henüz rota oluşturulmadı</h2><p>Tercihlerini belirleyip planını oluşturmaya başla.</p></div></section>
       </section>

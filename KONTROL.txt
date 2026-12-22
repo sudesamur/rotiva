@@ -1,0 +1,17 @@
+ROTIVA | Windows
+ZIP içindeki tüm dosyaları çıkar. Node.js 24 kuruluysa DEMO.cmd dosyasını aç.
+Tarayıcı açılmazsa http://127.0.0.1:5177 adresine git.
+
+1. Şu metni gir ve Metni Yorumla seçeneğine bas.
+Sultanahmet 5 saat 1000 TL tarih müze az yürüyüş
+300 dakika ve 1000 TL görünmeli. Rota henüz oluşmamalı.
+2. Süreyi 360, bütçeyi 900 yap. Topkapı altında Harem seç.
+Onayla ve plan oluştur seçeneğine bas. Harem sonucunun görüntüsünü al.
+3. Süreyi 10 yap, tekrar planla. Seçimin sığmadığı uyarısını kontrol et.
+4. 360 dakikaya dön. Terminali kapat. Sayfayı yenilemeden tekrar planla.
+Eski sonuç kaybolmalı. Tekrar dene düğmesinin ekran görüntüsünü al.
+5. DEMO.cmd dosyasını yeniden aç. İlk sekmeye dön ve Tekrar dene düğmesine bas.
+Tercihlerin korunmasını ve rotanın dönmesini kontrol et.
+6. Sprint 1 için altı bölgeyi, eksik ücret ve saat uyarılarını, bölge değişince
+seçimin temizlenmesini ve Topkapı ayrıntılarını incele.
+Ekran görüntüsü için Windows + Shift + S kullanabilirsin.

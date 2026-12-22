@@ -1,0 +1,18 @@
+2026-12-22T15:37:18.604Z 06.1 PASS {"region":"sultanahmet-eminonu","availableMinutes":300,"budgetTRY":1000,"interests":["history","museum"],"walkingPreference":"low","plannedStartTime":null,"requestedActivities":[],"ambiguities":[]}
+2026-12-22T15:37:18.604Z 06.2 PASS "sultanahmet-eminonu · 300 dk · 1000 TL · history, museum · low · Çok aktiviteli mekânlar için ziyaret türü seçin."
+2026-12-22T15:37:18.604Z 06.3 PASS "blocked"
+2026-12-22T15:37:18.607Z 07.1 PASS ["region"]
+2026-12-22T15:37:18.610Z 07.1 PASS ["availableMinutes"]
+2026-12-22T15:37:18.613Z 07.2 PASS {"region":"sultanahmet-eminonu","availableMinutes":360,"interests":[],"walkingPreference":"normal","startLocation":{"lat":41.0056,"lng":28.9769},"plannedStartTime":"10:00","weather":{"condition":"clear"},"selectedActivities":[]}
+2026-12-22T15:37:18.613Z 08.3 PASS "omitted"
+2026-12-22T15:37:18.616Z 07.3 PASS ["activity_not_found"]
+2026-12-22T15:37:18.618Z 08.2 PASS ["availableMinutes","0"]
+2026-12-22T15:37:18.618Z 08.2 PASS ["availableMinutes","-1"]
+2026-12-22T15:37:18.618Z 08.2 PASS ["budgetTRY","-1"]
+2026-12-22T15:37:18.619Z 08.1 PASS {"region":"sultanahmet-eminonu","availableMinutes":360,"interests":["history","museum"],"walkingPreference":"low","startLocation":{"lat":41.0056,"lng":28.9769},"plannedStartTime":"10:00","weather":{"condition":"clear"},"selectedActivities":[],"budgetTRY":900}
+2026-12-22T15:37:18.620Z 09.1 PASS "selection prompt, no default visit"
+2026-12-22T15:37:18.621Z 09.2 PASS [{"placeId":"topkapi-palace","activityId":"harem-bölümü-gezisi"}]
+2026-12-22T15:37:18.622Z 09.3 PASS "<p class=\"empty-state\">Verilen süre ve kısıtlarla uygun rota oluşturulamadı.</p><p class=\"warnings\">Seçilen aktivite rotaya alınamadı. Süre, bütçe ve uygunluğu kontrol edin. harem-bölümü-gezisi</p>"
+2026-12-22T15:37:18.624Z 10.1 PASS "one request"
+2026-12-22T15:37:18.624Z 10.2 PASS "Plan alınamadı. Bağlantınızı kontrol edip tekrar deneyin."
+2026-12-22T15:37:18.626Z 10.3 PASS {"region":"sultanahmet-eminonu","availableMinutes":360,"interests":["history","museum"],"walkingPreference":"low","startLocation":{"lat":41.0056,"lng":28.9769},"plannedStartTime":"10:00","weather":{"condition":"clear"},"selectedActivities":[{"placeId":"topkapi-palace","activityId":"harem-bölümü-gezisi"}],"budgetTRY":900}
